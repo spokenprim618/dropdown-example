@@ -1,0 +1,47 @@
+.p1::after{
+content:" -added after";
+color:aliceblue;
+background-color: black;
+font-weight: bold;
+
+/* adds something after the p element */
+}
+.p1::before{
+    content:"added before- ";
+}
+/* applies css to only first letter or line */
+.p2::first-letter{
+   font-weight: bold;
+   font-size: 20px;
+   color:blue;
+   font-variant-caps:all-petite-caps;
+   
+}
+.p3::first-line{
+    color:yellowgreen
+}
+/* applies css to markers to list */
+ol {
+    list-style-type: square;
+    border: 2px solid blue;
+  background-color: lightblue;
+  }
+  .p4,
+  .p5,
+  .p6 {
+    padding: 1px 10px;
+    background-color: #EEEEEE;
+    border: 2px solid #DDDDDD;
+   
+  }
+  ::marker{
+      color:red;
+      font-size: 24px;
+  }
+
+  /* changes stuff when you highlight text */
+  ::selection{
+      color:red;
+      background-color: yellow;
+  }
+  
